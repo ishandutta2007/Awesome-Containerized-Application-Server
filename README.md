@@ -22,23 +22,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)**  
-  **The most commercially integrated Kubernetes application platform.** **OpenShift Container Platform 4.21** bundles Kubernetes 1.34, CRI-O, and Red Hat Enterprise Linux CoreOS with lifecycle management, security controls, GitOps, and observability [citation:1]. **Subscription product with no public list price**; ROSA on AWS and ARO on Azure offer pay-as-you-go with **33% discount on annual contracts** [citation:1]. Positioned for regulated organizations wanting one vendor for support and a fully integrated platform. **Trade-off**: operational weight and subscription cost—choose for the operating model and support relationship, not for a performance claim [citation:1].
-
-- **[Amazon EKS](https://aws.amazon.com/eks/)**  
-  **Managed Kubernetes on AWS.** **$0.10 per cluster per hour** ($0.60 on extended support) with a **99.95% control-plane SLA** [citation:15]. Provides serverless container deployment via Fargate and EKS Auto Mode. **Gap**: nodes, add-ons, RBAC, and CI/CD remain your responsibility [citation:15]. Positioned for AWS-native teams wanting managed Kubernetes without operating the control plane.
-
-- **[Google GKE](https://cloud.google.com/kubernetes-engine)**  
-  **Managed Kubernetes on Google Cloud.** GKE Enterprise provides a cohesive platform for distributed clusters with hybrid management-plane support [citation:10]. Positioned for teams wanting the most mature managed Kubernetes with deep integration into Google's ecosystem.
-
-- **[Azure AKS](https://azure.microsoft.com/en-us/products/kubernetes-service)**  
-  **Managed Kubernetes on Azure.** **AKS Free** tier offers a free control plane with no financially backed SLA; **Standard** adds **99.95% uptime SLA with availability zones** at **$0.10 per cluster per hour** [citation:15]. Positioned for Azure-native organizations with existing commitments.
-
-- **[VMware Tanzu](https://tanzu.vmware.com/)**  
-  **Enterprise Kubernetes platform with application modernization tooling.** Positioned for organizations wanting a commercial platform with developer experience features alongside infrastructure management.
-
-- **[Platform9](https://platform9.com/)**  
-  **Managed Kubernetes and open-source cloud platform.** Positioned for teams wanting managed Kubernetes without the operational burden of self-hosting.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon EKS](https://aws.amazon.com/eks/)** | Managed Kubernetes on AWS with serverless container deployment via Fargate and EKS Auto Mode, plus a 99.95% control-plane SLA. | $0.10/cluster/hour (~$73/mo) for standard support; $0.60/cluster/hour for extended support (+ EC2/Fargate compute). | No free-forever tier; $0.10/hr control-plane fee applies immediately (promotional/startup AWS credits can offset costs). | Amazon: $716.9B (FY 2025) |
+| **[Google GKE](https://cloud.google.com/kubernetes-engine)** | Managed Kubernetes on Google Cloud with Standard and Autopilot modes and hybrid management-plane support. | $0.10/cluster/hour (~$74.40/mo) management fee (+ Compute Engine VMs or Autopilot pod resources). | Free-forever tier: $74.40/month credit per billing account (covers 1 zonal Standard or Autopilot cluster control plane; compute/storage billed separately). | Alphabet (Google): $402.8B (FY 2025) |
+| **[Azure AKS](https://azure.microsoft.com/en-us/products/kubernetes-service)** | Managed Kubernetes on Azure for Azure-native organizations, offering Standard (99.95% AZ SLA) and Premium tiers. | $0.10/cluster/hour (~$73/mo) for Standard tier; $0.60/cluster/hour for Premium tier (+ VM/storage costs). | Free-forever tier: $0.00/cluster/hour control plane (no financially backed SLA; recommended <10 nodes, ~1,000-node ceiling; underlying VMs billed separately). | Microsoft: $331.8B (FY 2026) |
+| **[VMware Tanzu](https://tanzu.vmware.com/)** | Enterprise Kubernetes platform with application modernization tooling, bundled under Broadcom's VMware Cloud Foundation / core-based licensing. | ~$995/feature/year starting commercial tier (scales by core count and feature tier). | No permanent free tier; 7-day free trial on cloud marketplaces (e.g., AWS Marketplace) or 90-day non-production evaluation via Broadcom portal. | Broadcom (VMware): $106.53B (FY 2026) |
+| **[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)** | Commercially integrated Kubernetes application platform bundling CRI-O, RHEL CoreOS, GitOps, and observability (ROSA/ARO/self-managed). | ~$0.171/hour per 4 worker vCPUs on ROSA/ARO (+ cloud infra), or ~€2,600+/core-pair/year for self-managed subscriptions. | 60-day free trial for self-managed/dedicated OpenShift (bring your own infra); free-forever Developer Sandbox with minimal preconfigured resources. | IBM (Red Hat): $67.5B (FY 2025) |
+| **[Platform9](https://platform9.com/)** | Managed Kubernetes and open-source cloud platform for teams wanting managed Kubernetes without self-hosting overhead. | $160/node/month on Growth tier (historically <$500/mo minimum; up to 50 nodes / 2,000 vCPUs, 99.9% SLA). | Free-forever "Freedom" tier: $0/month for up to 20 nodes and 800 vCPUs (community/self-service support). | Platform9: ~$14.5M–$20.5M est. (~$104M valuation) |
 
 ## Open-Source GitHub Projects
 
