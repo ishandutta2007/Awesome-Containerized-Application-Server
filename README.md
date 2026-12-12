@@ -1,6 +1,6 @@
 # Awesome-Containerized-Application-Server
 
-# Top Containerized Application Server Ecosystem
+## Top Containerized Application Server Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Jakarta EE Runtimes, Kubernetes-Native Platforms & Self-Hosted Application Servers*  
