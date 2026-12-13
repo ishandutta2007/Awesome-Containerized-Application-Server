@@ -9,7 +9,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Containerized-Application-Server/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Containerized-Application-Server?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Containerized-Application-Server/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Containerized-Application-Server?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Containerized-Application-Server/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -63,39 +63,39 @@ The global application server market is valued at approximately **$29.1B–$30.6
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[K3s](https://github.com/k3s-io/k3s)** [![GitHub stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
+- **[K3s](https://github.com/k3s-io/k3s)** [![GitHub_Stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
   **The lightweight Kubernetes distribution for edge, IoT, and CI/CD.** CNCF-certified, ~50 MB binary, minimum 512 MB RAM, single-command installation with embedded etcd for native HA, and SUSE/Rancher backing.
 
-- **[Rancher](https://github.com/rancher/rancher)** [![GitHub stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
+- **[Rancher](https://github.com/rancher/rancher)** [![GitHub_Stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
   **The most flexible multi-cluster Kubernetes management platform.** Manages heterogeneous Kubernetes distributions (K3s, RKE2, EKS, GKE, AKS) from a single control plane across on-premises, cloud, and edge.
 
-- **[Quarkus](https://github.com/quarkusio/quarkus)** [![GitHub stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=social&color=white)](https://github.com/quarkusio/quarkus/stargazers)  
+- **[Quarkus](https://github.com/quarkusio/quarkus)** [![GitHub_Stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=social&color=white)](https://github.com/quarkusio/quarkus/stargazers)  
   **Kubernetes-native Java stack tailored for GraalVM and OpenJDK HotSpot.** Delivers ultra-fast boot times and low memory footprint for containerized microservices and serverless Java workloads.
 
-- **[Apache Tomcat](https://github.com/apache/tomcat)** [![GitHub stars](https://img.shields.io/github/stars/apache/tomcat?style=social&color=white)](https://github.com/apache/tomcat/stargazers)  
+- **[Apache Tomcat](https://github.com/apache/tomcat)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/tomcat?style=social&color=white)](https://github.com/apache/tomcat/stargazers)  
   **The most widely deployed open-source servlet container (Apache 2.0 licensed).** Implements Jakarta Servlet, JSP, and Expression Language, and serves as the default embedded server for Spring Boot.
 
-- **[Eclipse Jetty](https://github.com/jetty/jetty.project)** [![GitHub stars](https://img.shields.io/github/stars/jetty/jetty.project?style=social&color=white)](https://github.com/jetty/jetty.project/stargazers)  
+- **[Eclipse Jetty](https://github.com/jetty/jetty.project)** [![GitHub_Stars](https://img.shields.io/github/stars/jetty/jetty.project?style=social&color=white)](https://github.com/jetty/jetty.project/stargazers)  
   **Lightweight, embeddable HTTP server and Jakarta Servlet container.** Widely used in containerized microservices, high-concurrency async workloads, and embedded Java applications.
 
-- **[WildFly](https://github.com/wildfly/wildfly)** [![GitHub stars](https://img.shields.io/github/stars/wildfly/wildfly?style=social&color=white)](https://github.com/wildfly/wildfly/stargazers)  
+- **[WildFly](https://github.com/wildfly/wildfly)** [![GitHub_Stars](https://img.shields.io/github/stars/wildfly/wildfly?style=social&color=white)](https://github.com/wildfly/wildfly/stargazers)  
   **Container-optimized full Jakarta EE application server.** Red Hat's open community project behind JBoss EAP with modular classloading, fast boot times, and full Jakarta EE 10 support.
 
-- **[RKE2](https://github.com/rancher/rke2)** [![GitHub stars](https://img.shields.io/github/stars/rancher/rke2?style=social&color=white)](https://github.com/rancher/rke2/stargazers)  
+- **[RKE2](https://github.com/rancher/rke2)** [![GitHub_Stars](https://img.shields.io/github/stars/rancher/rke2?style=social&color=white)](https://github.com/rancher/rke2/stargazers)  
   **Hardened Kubernetes distribution for regulated datacenters.** Provides CIS hardening by default, FIPS 140-2 compliance options, and seamless integration with Rancher.
 
-- **[OKD](https://github.com/openshift/okd)** [![GitHub stars](https://img.shields.io/github/stars/openshift/okd?style=social&color=white)](https://github.com/openshift/okd/stargazers)  
+- **[OKD](https://github.com/openshift/okd)** [![GitHub_Stars](https://img.shields.io/github/stars/openshift/okd?style=social&color=white)](https://github.com/openshift/okd/stargazers)  
   **The community-supported, free distribution of OpenShift.** Includes native OpenShift primitives (Routes, SCCs, BuildConfigs, ImageStreams) without commercial subscription fees.
 
-- **[Open Liberty](https://github.com/OpenLiberty/open-liberty)** [![GitHub stars](https://img.shields.io/github/stars/OpenLiberty/open-liberty?style=social&color=white)](https://github.com/OpenLiberty/open-liberty/stargazers)  
+- **[Open Liberty](https://github.com/OpenLiberty/open-liberty)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLiberty/open-liberty?style=social&color=white)](https://github.com/OpenLiberty/open-liberty/stargazers)  
   **IBM's cloud-native Jakarta EE and MicroProfile runtime.** Features composable features, fast container startup, and optional commercial support via IBM WebSphere Liberty.
 
-- **[Payara](https://github.com/payara/Payara)** [![GitHub stars](https://img.shields.io/github/stars/payara/Payara?style=social&color=white)](https://github.com/payara/Payara/stargazers)  
+- **[Payara](https://github.com/payara/Payara)** [![GitHub_Stars](https://img.shields.io/github/stars/payara/Payara?style=social&color=white)](https://github.com/payara/Payara/stargazers)  
   **Cloud-native Jakarta EE runtime with MicroProfile focus.** Offers Payara Micro for lightweight containerized microservices and Payara Server Full for enterprise workloads.
 
-- **[Eclipse GlassFish](https://github.com/eclipse-ee4j/glassfish)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-ee4j/glassfish?style=social&color=white)](https://github.com/eclipse-ee4j/glassfish/stargazers)  
+- **[Eclipse GlassFish](https://github.com/eclipse-ee4j/glassfish)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-ee4j/glassfish?style=social&color=white)](https://github.com/eclipse-ee4j/glassfish/stargazers)  
   **The reference-compatible open-source Jakarta EE application server.** Provides full Jakarta EE platform compliance for enterprise Java deployments.
 
 ### 🧩 Additional Open-Source Infrastructure Options
