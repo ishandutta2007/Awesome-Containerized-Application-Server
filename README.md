@@ -63,7 +63,7 @@ The global application server market is valued at approximately **$29.1B–$30.6
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[K3s](https://github.com/k3s-io/k3s)** [![GitHub_Stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
   **The lightweight Kubernetes distribution for edge, IoT, and CI/CD.** CNCF-certified, ~50 MB binary, minimum 512 MB RAM, single-command installation with embedded etcd for native HA, and SUSE/Rancher backing.
